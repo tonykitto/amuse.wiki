@@ -3,4 +3,5 @@
 ### Introduction
 To re-use the words of [CollectiveAccess](http://www.collectiveaccess.org), amuse_um is open-source collections management and presentation software designed for museums that allows you to create catalogues that closely conform to your needs. Unlike CollectiveAccess, amuse_um does not claim to handle large, heterogeneous collections that have complex cataloguing requirements, rather it aims to handle simple cataloguing requirements in the simplest way. Here simple means being written in vanilla JavaScript (no framework or 3rd-party libraries), using only a flat-file database with no back-end server.
 
+The programming [style|Style_guide] aims for ease of reading and no attempt has been made to improve performance at the expense of understanding by a programmer with limited experience of JavaScript. The current target is to handle collections with one million object property-value pairs and select one particular object within 1 second. See [Demonstrations and Performance|Demonstrations] .
 
