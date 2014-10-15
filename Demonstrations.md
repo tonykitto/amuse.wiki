@@ -4,7 +4,7 @@ The two demonstration programmes can be run simply by cloning amuse_um in Deskto
 ###CHOOSE_amuse_um.html
 allows any file to be chosen. Valid amuse_um JSON will be viewed. Four example amuse_um JSON files are provided in folder demo/json.
 
-**cooper_hewitt_Matchsafe.json** has been created from [the Cooper Hewitt collection objects csv on github](https://github.com/cooperhewitt/collection/blob/master/meta/objects.csv). No modifications were required to the data used and the property **id** was selected as the object number. An url to each object on the[cooperhewitt.org](https://collection.cooperhewitt.org/) website allows a comparison to be made with the demo. version and the on-line version.
+**cooper_hewitt_Matchsafe.json** has been created from [the Cooper Hewitt collection objects csv on github](https://github.com/cooperhewitt/collection/blob/master/meta/objects.csv). No modifications were required to the data used and the property **id** was selected as the object number. An url to each object on the [cooperhewitt.org](https://collection.cooperhewitt.org/) website allows a comparison to be made with the demo. version and the on-line version.
 
 **tate_turner_oils.json** has been created from the [Tate Art Gallery artwork csv on github](https://github.com/tategallery/collection/blob/master/artwork_data.csv). In this case, one modification was made with thumbnail_url being re-named primary_image to correspond with the cooperhewitt image property name. It is apparent that in the Tate artwork csv, the dimensions width and height are incorrectly transposed.
 
