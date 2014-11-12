@@ -41,11 +41,11 @@ The main groups of information covered by Spectrum include acquisition, identifi
 ```
 
 The metadata property names "date", "edition", "manual", "name" and "version" are reserved.
-* **date** is added or updated by the **EDIT** module when an amuse_um file is published in the form of the string "date month year"
-* **edition** is a decimal string incremented by 1 when an amuse_um file is published
-* **manual** with a string value of "true" is used to confirm that a amuse_um json file has been edited by hand (see [[editing amuse_um json files|EDITING]] for more details)
-* **name** is optionally added as a brief description of the recorded collection
-* **version** is currently unused but is reserved for any future incompatible updates to the amuse_um json format
+* **date** is added or updated in the form of the string "date month year" by the **EDIT** module when an amuse_um file is published.
+* **edition** is a decimal string incremented by 1 when an amuse_um file is published.
+* **manual** with a string value of "true" is used to confirm that an amuse_um JSON file has been edited by hand (see [[editing amuse_um JSON files|EDITING]] for more details).
+* **name** is optionally added as a brief description of the recorded collection.
+* **version** is currently unused but is reserved for any future incompatible updates to the amuse_um JSON format.
 
 
 

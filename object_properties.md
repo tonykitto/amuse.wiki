@@ -1,5 +1,5 @@
 ## museum object properties
-Each museum object contains only name/value pairs for non-zero property values and not all possible property names. This example shows a possible starting point whatever the kind of collection being handled.
+Each museum object contains only name/value pairs for non-empty property values, not any unused properties. This example shows a possible starting point whatever the kind of collection being handled.
 ```
     "some_object": {
       "briefly": "a very short description",
