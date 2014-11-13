@@ -1,7 +1,7 @@
 ## collection metadata properties
 **"$props"** lists all the valid property names that may apply to a museum object and this list can be used as part of a validity check of the museum objects records. Because there may be a large number of possible property names, the list can be organised into smaller groups for viewing or as tabbed forms used during editing.
 
-The main groups of information covered by Spectrum include acquisition, identification, location and movement control, description, production, association and disposal. This example grouping is part of the metadata used in the Towneley PCF demo example :
+The main groups of information covered by [Collections Trust's Spectrum](http://www.collectionstrust.org.uk/spectrum) include acquisition, identification, location and movement control, description, production, association and disposal. This example grouping is part of the metadata used in the Towneley PCF demo example :
 ```
   "$props": [
     "briefly",
