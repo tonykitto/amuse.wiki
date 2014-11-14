@@ -1,2 +1,4 @@
 ## FILE_STRUCTURE
-to be added
+[[images/amuse_um_directory.gif]]
+
+Add text here.
