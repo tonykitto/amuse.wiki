@@ -5,7 +5,8 @@ To re-use the words of [CollectiveAccess](http://www.collectiveaccess.org), amus
 
 Central to amuse_um is the JSON subset used, see overview of [[amuse_um JSON|JSON]] for a description of the basic features. An amuse_um JSON file can be viewed with [[amuse_VIEW.js|VIEWING]] and [[amuse_EDIT.js|EDITING]] extends the viewer to update and extend the file content.
 
-amuse_um is seen as one tool within a Collection Management System and the [[file structure|FILE_STRUCTURE]] is organised with directory CMS as the root with **images** and **amuse_um** as sub-directories.   
-
+[[images/amuse_um_directory.gif]]
+amuse_um is seen as one tool within a Collection Management System and the file structure is organised with directory CMS as the root with **images** and **amuse_um** as sub-directories. 
+  
 The programming [[style|Style_guide]] aims for ease of reading and no attempt has been made to improve performance at the expense of understanding by a programmer with limited experience of JavaScript. The current target is to handle collections with one million object property-value pairs and select one particular object within 1 second. See [[Demonstrations and Performance|Demonstrations]] .
 
