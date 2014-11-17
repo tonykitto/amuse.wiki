@@ -1,10 +1,10 @@
 ## node-webkit
 [[images/amuse_um_directory.gif]]
-[node-webkit](https://github.com/rogerwang/node-webkit) is an app runtime based on Chromium and node.js. Copy node-webkit into the CMS folder and add package.jon containing the package name and the main html index. 
+[node-webkit](https://github.com/rogerwang/node-webkit) is an app runtime based on Chromium and node.js. Copy node-webkit into the CMS folder and add package.json containing the package name and the main html index. 
 ````
 {
   "name": "amuse_um index",
-  "main": "amuse_um/nodewebkit_index.html"
+  "main": "nodewebkit_index.html"
 }
 ````
 nodewebkit_index.html is invoked by running nw.exe and can be a very simple page with links to other apps making full use of node. 
