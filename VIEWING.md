@@ -3,6 +3,8 @@
 
 Objects are displayed one at a time on the right of the screen. The left column contains the object box with the currently selected object number and below it a filter text box and a properties sort select list. The collection list in the bottom part of the left column is constrained to be contained within the viewing screen and makes use of the CSS overflow property scroll control.
 
+Each line in the collection list contains an object number followed by the value of the object's mandatory property. The mandatory property name for a museum object is normally "briefly", where the value is a very brief description of the object and need not be unique. This value may also be appropriate for the description metadata field of the object's main digital image. 
+
 With a desktop system the quickest way to scroll through the collection is to focus on the object box and use the keyboard's up and down arrow keys. The equivalent on a tablet is tap the up and down arrow icons at the top of the page.
 
 Clicking on the object number, highlighted blue in the collection list, also brings up the selected object. A particular object may also be selected by typing its  object number in the object box and pressing return or tab. 
