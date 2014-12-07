@@ -1,7 +1,7 @@
 ## amuse_um JSON
 A JSON Object is a text format that begins with a left curly bracket { and ends with a right curly bracket } . Inside it there can be one or more name/value pairs.
 
-Each name is a character string surrounded by double quotation marks eg "name" .  
+Each name is a character string surrounded by double quotation marks, eg "name" .  
 In **amuse_um JSON**, the value, separated from the name by a colon character, may only be one of three kinds
 * character string - "name" : "value"
 * a list (a one-dimensional array of strings - "$name" : ["value", ... "value"]
