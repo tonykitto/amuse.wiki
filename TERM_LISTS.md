@@ -1,5 +1,5 @@
 ## Term lists
-[[image/TERMLIST_1.jpg]]
+[[images/TERMLIST_1.jpg]]
 
 Rather than keying text into a text box for a particular property name, data from a list of controlled terms may be optionally selected from a drop-down list. The lists of controlled terms are stored as an amuse JSON file named **amuse_TERMS.js** in exactly the same format as a collection of museum objects. In this case, the file contains only one object entry **amuse_TERMS.objects.terms**.
 
