@@ -45,7 +45,7 @@ The metadata property names "date", "edition", "author", "image_folder", "manual
 * **edition** is a decimal string incremented by 1 when an amuse_um file is published.
 * **author** has a string value, which by convention is a set of initials indicating who edited the record
 * **image_folder** has the name of a sub_folder used for the images of a particular collection.
-* **manual** with a string value of "true" is used to confirm that an amuse_um JSON file has been edited by hand (see [[editing amuse_um JSON files|EDITING]] for more details).
+* **manual** with a string value of "yes" shows the file has been saved as a JSON file that may be edited by hand rather than as a JavaScript file that is automatically saved in the objects folder with changes recorded in the json_archive folder, (see [[editing amuse_um JSON files|EDITING]] for more details).
 * **name** is optionally added as a brief description of the recorded collection.
 * **version** is currently unused but is reserved for any future incompatible updates to the amuse_um JSON format.
 
