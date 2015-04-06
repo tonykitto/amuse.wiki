@@ -13,7 +13,7 @@ Neither leading or trailing under_score or camelCase are used. Under_score withi
 Single letters are used in for loops, starting with i and progressing through j,k etc. , avoiding unintentional use of same variable in different loops. 
 
 ### Variables
-All variables within functions are declared at the top of their scope, appearing in the order in which they are assigned on the lines below, rather than any being assigned where they are declared. Global Object properties may be assigned a value when they are declared to indicate their intended use. 
+All variables within functions are declared at the top of their scope, appearing in the order in which they are assigned on the lines below, rather than any being assigned where they are declared. 
 
-
+The software is organised as a small number of JavaScript files using the Revealing Module Pattern so as to minimise the number of global variables. The shared variables within each module should have meaningful names and these names should not be re-used for local variables within the module's functions. 
 
