@@ -41,7 +41,7 @@ The main groups of information covered by [Collections Trust's Spectrum](http://
 ```
 
 The metadata property names "date", "edition", "author", "image_folder", "manual", "name" and "version" are reserved.
-* **date** is added or updated in the form of the string "date month year" by the **EDIT** module when an amuse_um file is published.
+* **date** is added or updated in the form of the string "date month year" by the **Editor** module when an amuse_um file is published.
 * **edition** is a decimal string incremented by 1 when an amuse_um file is published.
 * **author** has a string value, which by convention is a set of initials indicating who edited the record
 * **image_folder** has the name of a sub_folder used for the images of a particular collection.
