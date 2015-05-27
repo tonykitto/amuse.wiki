@@ -1,7 +1,7 @@
 ## Demonstrations and performance measures
 The two demonstration programmes can be run simply by cloning amuse in Desktop or downloading as a zip file.
 
-###CHOOSE_amuse_um.html
+###CHOOSE_amuse.html
 allows any file to be chosen. Valid amuse JSON will be viewed and can be edited and manually stored in local file-store. Four example amuse JSON files are provided in folder demo/json.  
 **Note**  A more practical approach to saving edited files automatically has been implemented with [[node-webkit|node_webkit]].
 

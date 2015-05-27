@@ -1,5 +1,5 @@
 ## node-webkit
-[[images/amuse_um_directory.gif]]
+[[images/amuse_directory.gif]]
 [node-webkit](https://github.com/rogerwang/node-webkit) is an app runtime based on Chromium and node.js. Copy node-webkit into the CMS folder and add package.json containing the package name and the main html index. 
 ````
 {
