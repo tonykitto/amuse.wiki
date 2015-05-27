@@ -1,4 +1,4 @@
-## VIEWING amuse_um json files
+## VIEWING amuse json files
 [[images/VIEW_1.jpg]]
 
 Objects are displayed one at a time on the right of the screen. The left column contains the object box with the currently selected object number and below it a filter text box and a properties sort select list. The collection list in the bottom part of the left column is constrained to be contained within the viewing screen and makes use of the CSS overflow property scroll control.
